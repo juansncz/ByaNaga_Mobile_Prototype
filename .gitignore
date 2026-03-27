@@ -1,0 +1,6 @@
+# NestJS / Node related
+**/node_modules/
+**/dist/
+**/npm-debug.log*
+**/.env
+**/package-lock.json
